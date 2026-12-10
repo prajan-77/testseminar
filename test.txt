@@ -5,6 +5,10 @@ int main()
     int roll;
     char name[50];
     float marks;
+    int attendance;
+
+    printf("Enter Attendance Percentage: ");
+    scanf("%d", &attendance);
 
     printf("===== STUDENT MANAGEMENT SYSTEM =====\n");
 
@@ -22,6 +26,8 @@ int main()
     printf("Roll Number: %d\n", roll);
     printf("Name: %s\n", name);
     printf("Marks: %.2f\n", marks);
+    printf("Attendance: %d%%\n", attendance);
+
 
     return 0;
 }
